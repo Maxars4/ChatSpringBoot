@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.dozza.chatfx.controllers.OnlineUsersController">
+   <children>
+      <Label layoutX="205.0" layoutY="25.0" text="Список пользователей в сети">
+         <font>
+            <Font size="29.0" />
+         </font></Label>
+      <ListView fx:id="onlineUsersListView" layoutX="33.0" layoutY="89.0" prefHeight="482.0" prefWidth="734.0" />
+   </children>
+</AnchorPane>

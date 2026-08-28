@@ -1,0 +1,14 @@
+Manifest-Version: 1.0
+Main-Class: com.dozza.chatfx.program.Program
+Class-Path: javafx-fxml-19.jar commons-io-2.8.0.jar javafx-graphics-19.j
+ ar commons-lang-2.6.jar slf4j-api-1.6.1.jar jackson-core-2.14.2.jar ann
+ otations-1.3.9.jar snakeyaml-1.23.jar okhttp-eventsource-1.10.0.jar jso
+ nschema2pojo-core-1.1.1.jar lombok-1.18.22.jar commons-lang3-3.11.jar j
+ ackson-databind-2.14.2.jar javafx-controls-19-win.jar jackson-annotatio
+ ns-2.14.2.jar jackson-datatype-jsr310-2.14.2.jar okio-1.13.0.jar jackso
+ n-dataformat-yaml-2.9.10.jar jsr305-3.0.1.jar codemodel-2.6.jar slf4j-s
+ imple-1.6.1.jar joda-time-2.2.jar javafx-fxml-19-win.jar javaparser-1.0
+ .10.jar gson-2.8.6.jar javafx-graphics-19-win.jar javafx-base-19-win.ja
+ r okhttp-3.8.1.jar validation-api-1.0.0.GA.jar javafx-controls-19.jar j
+ avafx-base-19.jar
+

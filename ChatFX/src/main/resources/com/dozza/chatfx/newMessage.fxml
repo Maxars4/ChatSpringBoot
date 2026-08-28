@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.dozza.chatfx.controllers.NewMessageController">
+   <children>
+      <TextArea fx:id="messageTextArea" layoutX="38.0" layoutY="83.0" prefHeight="400.0" prefWidth="725.0" />
+      <Label layoutX="269.0" layoutY="23.0" text="Новое сообщение">
+         <font>
+            <Font size="31.0" />
+         </font>
+      </Label>
+      <Button layoutX="189.0" layoutY="511.0" mnemonicParsing="false" onAction="#sendButton" prefHeight="57.0" prefWidth="423.0" text="Отправить">
+         <font>
+            <Font size="27.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

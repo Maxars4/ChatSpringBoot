@@ -1,0 +1,44 @@
+POST localhost:8080/user/auth?login=1&password=1
+
+###
+POST localhost:8080/user/auth?login=2&password=2
+
+###
+GET localhost:8080/user
+Authorization: Bearer_{{user}}
+
+
+###
+POST localhost:8080/user
+content-type:application/json
+
+{
+  "name" : "2",
+  "login" : "2",
+  "password" : "2"
+}
+
+
+###
+GET localhost:8080/chat/1
+Authorization: Bearer_{{user}}
+###
+GET localhost:8080/chat/2
+Authorization: Bearer_{{user2}}
+
+###
+POST localhost:8080/chat/message/1
+Authorization: Bearer_{{user}}
+content-type:application/json
+
+{
+  "text" : "hello"
+}
+
+###
+GET localhost:8080/chat/online
+Authorization: Bearer_{{user}}
+
+###
+GET localhost:8080/chat
+Authorization: Bearer_{{user}}

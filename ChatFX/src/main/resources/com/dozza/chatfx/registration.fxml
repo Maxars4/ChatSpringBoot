@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.dozza.chatfx.controllers.RegistrationController">
+   <children>
+      <Label layoutX="113.0" layoutY="240.0" text="Логин">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+      <Label layoutX="113.0" layoutY="369.0" text="Пароль">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+      <Label layoutX="286.0" layoutY="46.0" text="Регистрация">
+         <font>
+            <Font size="40.0" />
+         </font>
+      </Label>
+      <TextField fx:id="loginTextField" layoutX="113.0" layoutY="285.0" prefHeight="31.0" prefWidth="585.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="passwordTextField" layoutX="113.0" layoutY="414.0" prefHeight="31.0" prefWidth="585.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+      <Button layoutX="256.0" layoutY="491.0" mnemonicParsing="false" onAction="#regButton" text="Зарегистрироваться">
+         <font>
+            <Font size="28.0" />
+         </font>
+      </Button>
+      <Label layoutX="113.0" layoutY="122.0" text="Имя">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+      <TextField fx:id="nameTextField" layoutX="113.0" layoutY="167.0" prefHeight="31.0" prefWidth="585.0">
+         <font>
+            <Font size="15.0" />
+         </font>
+      </TextField>
+   </children>
+</AnchorPane>
